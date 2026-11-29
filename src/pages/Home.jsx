@@ -1,4 +1,4 @@
-
+import profilePhoto from "../assets/aarchi.jpg";
 import { Link } from "react-router-dom";
 
 function Home() {
@@ -50,7 +50,9 @@ function Home() {
             <span>✳</span>
           </div>
 
-          <div className="hero-monogram">AS.</div>
+          <div className="hero-photo">
+         <img src={profilePhoto} alt="Aarchi Vivek Surve" />
+          </div>
 
           <div className="hero-card-bottom">
             <div>
