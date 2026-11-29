@@ -53,7 +53,7 @@ function Contact() {
           <div className="contact-detail">
             <span>EMAIL</span>
             <a href="mailto:aarchisurve2@gmail.com">
-              aarchisurve2.com ↗
+              aarchisurve2@gmail.com ↗
             </a>
           </div>
 

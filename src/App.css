@@ -269,14 +269,15 @@
 
 .floating-note {
   position: absolute;
-  bottom: 80px;
-  left: -30px;
-  padding: 15px 20px;
+  bottom: 15px;
+  left: -35px;
+  padding: 12px 18px;
   border-radius: 30px;
   background: white;
   box-shadow: 0 8px 30px #20382d14;
   font-size: 12px;
   color: #536d53;
+  z-index: 2;
 }
 
 .floating-note span {
@@ -805,6 +806,22 @@
 }
 
 .hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.about-photo {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.about-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;

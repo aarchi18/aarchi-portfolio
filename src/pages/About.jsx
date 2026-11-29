@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import profilePhoto from "../assets/aarchi.jpg";
 
 function About() {
   return (
@@ -10,10 +11,12 @@ function About() {
       </h1>
 
       <div className="about-layout">
-        <div className="about-card">
-          <div className="about-initials">AS.</div>
-          <p>CURIOUS MIND. CREATIVE SOUL.</p>
-        </div>
+       <div className="about-card">
+       <div className="about-photo">
+       <img src={profilePhoto} alt="Aarchi Vivek Surve" />
+     </div>
+     <p>CURIOUS MIND. CREATIVE SOUL.</p>
+     </div>
 
         <div className="about-text">
           <h2>Hello there! I'm Aarchi.</h2>
